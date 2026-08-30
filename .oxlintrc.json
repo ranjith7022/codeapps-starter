@@ -1,0 +1,29 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "env": {
+    "browser": true,
+    "es2020": true
+  },
+  "globals": {
+    "React": "readonly"
+  },
+  "ignorePatterns": ["dist"],
+  "rules": {
+    "correctness": "all",
+    "perf": "all",
+    "suspicious": "all",
+    "style": "warn",
+    "typescript": "all",
+    "react": "all",
+    "jsx-a11y": "all",
+    "import": "all"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.{ts,tsx}"],
+      "rules": {
+        "typescript": "all"
+      }
+    }
+  ]
+}
